@@ -12,6 +12,41 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" /></noscript>
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../home.css" />
+  <style>
+    /* Lime accent */
+    .nav-link.active, .nav-link:hover { color:#A6E22E !important; }
+    /* Bold hat section */
+    .hat-poster{background:#A6E22E;padding:clamp(2.5rem,6vw,4.5rem) clamp(1.5rem,6vw,5rem);text-align:center;overflow:hidden}
+    .hat-poster-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3.4rem,11vw,7.5rem);line-height:.9;letter-spacing:.03em;color:transparent;-webkit-text-stroke:2px rgba(17,17,17,.4);margin:0}
+    .hat-poster-img{display:block;width:min(540px,92%);margin:clamp(-3.5rem,-6vw,-1.5rem) auto 0;mix-blend-mode:multiply}
+    .hat-rainbow{font-size:clamp(2.6rem,8vw,4.5rem);font-weight:700;line-height:1;margin:.2rem 0 .4rem}
+    .hat-rainbow sup{font-size:.42em;color:#1E7FE0}
+    .hat-copy{max-width:470px;margin:0 auto 1.1rem;color:#1a1a1a;font-size:1rem}
+    .hat-badges{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.6rem}
+    .hat-badges span{border:1.5px solid #111;border-radius:999px;padding:.35rem .9rem;font-size:.68rem;letter-spacing:.2em;font-weight:700}
+    /* Modern live radio */
+    .radio-live{background:#EDF5D8;padding:clamp(2rem,5vw,4rem) clamp(1.5rem,6vw,5rem)}
+    .radio-card{max-width:860px;margin:0 auto;background:#111;border-radius:20px;padding:clamp(1.8rem,5vw,2.6rem);color:#f2f2f0;box-shadow:0 18px 40px rgba(60,80,20,.18)}
+    .radio-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
+    .onair-pill{display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid #A6E22E;color:#A6E22E;border-radius:999px;padding:.4rem .9rem;font-size:.7rem;letter-spacing:.22em;font-weight:700}
+    .onair-pill i{width:9px;height:9px;border-radius:50%;background:#A6E22E;animation:sjpPulse 1.2s infinite}
+    @keyframes sjpPulse{0%,100%{opacity:1}50%{opacity:.25}}
+    .radio-from{font-size:.7rem;letter-spacing:.22em;opacity:.65}
+    .radio-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,9vw,5.2rem);line-height:.95;letter-spacing:.04em;margin:1.4rem 0 .4rem}
+    .radio-title em{font-style:normal;color:#A6E22E}
+    .radio-hosts{margin:0 0 .3rem;opacity:.85}
+    .radio-sched{margin:0;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#A6E22E;font-weight:700}
+    .radio-controls{display:flex;align-items:center;gap:1.2rem;margin-top:1.8rem;flex-wrap:wrap}
+    .radio-play{width:76px;height:76px;border-radius:50%;border:none;background:#A6E22E;color:#111;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .radio-eq{display:flex;align-items:flex-end;gap:5px;height:44px}
+    .radio-eq span{width:6px;height:14px;background:#A6E22E;border-radius:3px}
+    .radio-eq.active span{animation:sjpEq .7s ease-in-out infinite alternate}
+    .radio-eq span:nth-child(2){animation-delay:.12s}.radio-eq span:nth-child(3){animation-delay:.24s}
+    .radio-eq span:nth-child(4){animation-delay:.06s}.radio-eq span:nth-child(5){animation-delay:.3s}
+    .radio-eq span:nth-child(6){animation-delay:.18s}.radio-eq span:nth-child(7){animation-delay:.36s}
+    @keyframes sjpEq{from{height:12px}to{height:44px}}
+    .radio-hint{font-size:.82rem;opacity:.75}
+  </style>
 </head>
 <body class="home-page">
 
@@ -57,52 +92,35 @@
   </section>
 
   <!-- ── A HAT THAT LAST A LIFE TIME ── -->
-  <section class="section-orange" id="shop" style="background:#A6E22E;">
-    <h2 class="section-title">A HAT THAT LAST A LIFE TIME</h2>
-    <div class="product-single">
-      <div class="product-card product-card--single">
-        <img loading="lazy" src="../images/jazz-nylon-cap-black.jpg" alt="The Jazz Nylon Cap — Black" />
-      </div>
-    </div>
-    <div class="buy-row">
-      <a href="https://somejazzplaying.bigcartel.com/product/the-jazz-nylon-cap-black" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
-    </div>
+  <section class="hat-poster" id="shop">
+    <h2 class="hat-poster-title">A HAT THAT<br>LASTS A LIFETIME</h2>
+    <img class="hat-poster-img" loading="lazy" src="../images/jazz-nylon-cap-black.jpg" alt="The Jazz Nylon Cap — Black" />
+    <p class="hat-rainbow"><span style="color:#2E9E1B">J</span><span style="color:#F07800">a</span><span style="color:#E02020">z</span><span style="color:#7B2FE0">z</span><sup>®</sup></p>
+    <p class="hat-copy">Black nylon. Rainbow embroidery. Built to be worn every day, not kept in a box.</p>
+    <div class="hat-badges"><span>NYLON</span><span>EMBROIDERED</span><span>BLACK</span></div>
+    <a href="https://somejazzplaying.bigcartel.com/product/the-jazz-nylon-cap-black" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
   </section>
 
-  <!-- ── SJP SESSION PLAYER ── -->
-  <section class="section-orange" id="radio">
-    <div class="session-player" id="sessionPlayer">
+  <!-- ── SOME JAZZ PLAYING RADIO — LIVE ── -->
+  <section class="radio-live" id="radio">
+    <div class="radio-card">
       <audio id="sessionAudio" preload="none"></audio>
-
-      <div class="session-art-wrap">
-        <img id="sessionArt" src="../images/jib-playlist-v1.png" alt="Jazz Is Black Playlist Vol.1" class="session-art" />
+      <div class="radio-top">
+        <span class="onair-pill"><i></i>ON AIR</span>
+        <span class="radio-from">LIVE FROM ATLANTA</span>
       </div>
-
-      <div class="session-info">
-        <div class="session-label-row">
-          <span class="radio-dot" id="sessionDot"></span>
-          <span class="session-count" id="sessionCount">ON AIR</span>
-        </div>
-        <p class="session-title" id="sessionTitle">SOME JAZZ PLAYING RADIO — LIVE</p>
-      </div>
-
-      <div class="radio-bars" id="sessionBars">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-
-      <div class="session-controls">
-        <button class="radio-btn" id="sessionBtn" aria-label="Play">
-          <svg id="sessionIconPlay" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
-          <svg id="sessionIconPause" viewBox="0 0 24 24" fill="currentColor" width="28" height="28" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+      <h2 class="radio-title">SOME JAZZ<br>PLAYING <em>RADIO</em></h2>
+      <p class="radio-hosts">Duke + MoRuf, live together. Same music, same time.</p>
+      <p class="radio-sched">Launch Sun Dec 27 · 6PM EST — then every Sunday 6PM EST</p>
+      <div class="radio-controls">
+        <button class="radio-play" id="sessionBtn" aria-label="Play live radio">
+          <svg id="sessionIconPlay" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M8 5v14l11-7z"/></svg>
+          <svg id="sessionIconPause" viewBox="0 0 24 24" fill="currentColor" width="32" height="32" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
         </button>
-      </div>
-
-      <div class="radio-tap-overlay" id="sessionOverlay">
-        <span>TAP TO PLAY</span>
+        <div class="radio-eq" id="sessionBars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="radio-hint" id="sessionTitle">Tap play — joins the live broadcast</p>
       </div>
     </div>
-    <p class="channel-label">SOME JAZZ PLAYING RADIO — LIVE FROM ATLANTA</p>
-    <p class="channel-label">LAUNCH SHOW SUN DEC 27 AT 6PM EST — THEN LIVE EVERY SUNDAY AT 6PM EST</p>
   </section>
 
   <!-- ── ARCHIVE PROJECTS ── -->
@@ -251,33 +269,27 @@
       const STREAM = 'https://distributions-scanners-boom-symphony.trycloudflare.com/live';
       const audio   = document.getElementById('sessionAudio');
       const title   = document.getElementById('sessionTitle');
-      const dot     = document.getElementById('sessionDot');
       const bars    = document.getElementById('sessionBars');
       const btn     = document.getElementById('sessionBtn');
       const iconPlay  = document.getElementById('sessionIconPlay');
       const iconPause = document.getElementById('sessionIconPause');
-      const overlay = document.getElementById('sessionOverlay');
 
       function setPlaying(on) {
         iconPlay.style.display  = on ? 'none' : '';
         iconPause.style.display = on ? ''     : 'none';
-        dot.classList.toggle('active', on);
         bars.classList.toggle('active', on);
-        overlay.style.display = 'none';
       }
       function playLive() {
         // Fresh URL each play so you join at the live edge, not a stale buffer.
         audio.src = STREAM + '?t=' + Date.now();
         audio.play().then(() => setPlaying(true)).catch(() => {
-          title.textContent = 'LIVE RADIO OFFLINE — CHECK BACK SOON';
-          overlay.style.display = 'flex';
+          title.textContent = 'Live radio offline — check back soon';
         });
       }
       btn.addEventListener('click', function () {
         if (audio.paused) playLive();
         else { audio.pause(); audio.removeAttribute('src'); audio.load(); setPlaying(false); }
       });
-      overlay.addEventListener('click', playLive);
       audio.addEventListener('playing', () => setPlaying(true));
       audio.addEventListener('pause',   () => setPlaying(false));
       audio.addEventListener('error',   () => { if (!audio.paused) setPlaying(false); });
