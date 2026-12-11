@@ -43,40 +43,29 @@
     </button>
   </section>
 
-  <!-- ── SPIKE JOINT FEATURE ── -->
-  <section class="section-dark" id="spike-joint">
-    <h2 class="section-title">SPIKE JOINT</h2>
-    <div class="spike-carousel">
-      <button class="spike-prev" aria-label="Previous">&#8592;</button>
-      <div class="spike-track-wrap">
-        <div class="spike-track" id="spikeTrack">
-          <img src="../images/spike-joint-1.jpg" alt="Spike Joint" />
-          <img src="../images/spike-joint-2.jpg" alt="Spike Joint" />
-          <img src="../images/spike-joint-3.jpg" alt="Spike Joint" />
-        </div>
+  <!-- ── THE "JAZZ" NYLON CAP ── -->
+  <section class="section-dark" id="jazz-nylon-cap">
+    <h2 class="section-title">THE &ldquo;JAZZ&rdquo; NYLON CAP</h2>
+    <div class="product-single">
+      <div class="product-card product-card--single">
+        <img loading="lazy" src="../images/jazz-nylon-cap-black.jpg" alt="The Jazz Nylon Cap — Black" />
       </div>
-      <button class="spike-next" aria-label="Next">&#8594;</button>
-    </div>
-    <div class="spike-dots" id="spikeDots">
-      <span class="spike-dot active"></span>
-      <span class="spike-dot"></span>
-      <span class="spike-dot"></span>
     </div>
     <div class="buy-row">
-      <a href="https://somejazzplaying.bigcartel.com/product/sjp-friends-family-tee" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
+      <a href="https://somejazzplaying.bigcartel.com/product/the-jazz-nylon-cap-black" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
     </div>
   </section>
 
-  <!-- ── TSHIRT SECTION ── -->
-  <section class="section-orange" id="shop">
-    <h2 class="section-title">FRIENDS &amp; FAMILY TEE</h2>
+  <!-- ── A HAT THAT LAST A LIFE TIME ── -->
+  <section class="section-orange" id="shop" style="background:#A6E22E;">
+    <h2 class="section-title">A HAT THAT LAST A LIFE TIME</h2>
     <div class="product-single">
       <div class="product-card product-card--single">
-        <img loading="lazy" src="../images/spikejointtee.png" alt="Friends & Family Tee" />
+        <img loading="lazy" src="../images/jazz-nylon-cap-black.jpg" alt="The Jazz Nylon Cap — Black" />
       </div>
     </div>
     <div class="buy-row">
-      <a href="https://somejazzplaying.bigcartel.com/product/sjp-friends-family-tee" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
+      <a href="https://somejazzplaying.bigcartel.com/product/the-jazz-nylon-cap-black" target="_blank" rel="noopener" class="buy-btn">BUY NOW</a>
     </div>
   </section>
 
@@ -92,9 +81,9 @@
       <div class="session-info">
         <div class="session-label-row">
           <span class="radio-dot" id="sessionDot"></span>
-          <span class="session-count" id="sessionCount">01 / 21</span>
+          <span class="session-count" id="sessionCount">ON AIR</span>
         </div>
-        <p class="session-title" id="sessionTitle">—</p>
+        <p class="session-title" id="sessionTitle">SOME JAZZ PLAYING RADIO — LIVE</p>
       </div>
 
       <div class="radio-bars" id="sessionBars">
@@ -112,7 +101,8 @@
         <span>TAP TO PLAY</span>
       </div>
     </div>
-    <p class="channel-label">SOME JAZZ PLAYING RADIO — NOW PLAYING: JAZZ IS BLACK PLAYLIST VOL. 1</p>
+    <p class="channel-label">SOME JAZZ PLAYING RADIO — LIVE FROM ATLANTA</p>
+    <p class="channel-label">LAUNCH SHOW SUN DEC 27 AT 6PM EST — THEN LIVE EVERY SUNDAY AT 6PM EST</p>
   </section>
 
   <!-- ── ARCHIVE PROJECTS ── -->
@@ -256,53 +246,17 @@
   </script>
 
   <script>
-    // SJP Session playlist player
+    // SJP live radio player
     (function () {
-      const BASE = 'https://cdn.somejazzplaying.com:8443/playlist/';
-      const tracks = [
-        { title: "My Favorite Things",           file: "07-My Favorite Things [fiAzWg2yq9M].mp3" },
-        { title: "Portrait of Tracy",            file: "10-Portrait of Tracy [nsZ_1mPOuyk].mp3" },
-        { title: "Rain",                         file: "11-SWV - Rain [e4C0r7UM4Cs].mp3" },
-        { title: "I Thought It Was You",         file: "04-I Thought It Was You [xDyyaT8Tp8g].mp3" },
-        { title: "You Stepped Out Of A Dream",   file: "12-Samara Joy - You Stepped Out Of A Dream (Studio Version) [vVKbeUs0a_A].mp3" },
-        { title: "Set Your Spirit Free",         file: "14-Set Your Spirit Free [vdGA5S9ZXN8].mp3" },
-        { title: "Readymade",                    file: "21-readymade [BG0UrSWV85s].mp3" },
-        { title: "running",                      file: "15-Sparklmami - running (Official Video) [7IFaj7BwEEs].mp3" },
-        { title: "Saudade Vem Correndo",         file: "13-Saudade Vem Correndo [D0a4vuKQR5w].mp3" },
-        { title: "Runnin'",                      file: "16-The Pharcyde - Runnin' [pwHuEDCM7xs].mp3" },
-        { title: "No Stranger To Love",          file: "08-No Stranger To Love ⧸ Want You [rnWgRyRjcCk].mp3" },
-        { title: "Groove Theory",                file: "20-groove theory [qantWmcGmMc].mp3" },
-        { title: "Lyrics to Go",                 file: "06-Lyrics to Go [QE1afZJSvqI].mp3" },
-        { title: "Yes Or No",                    file: "18-Yes Or No (Rudy Van Gelder 24 Bit Mastering⧸1999 Digital Remaster) [fK9CiB1Tu24].mp3" },
-        { title: "Piece of Mind",                file: "09-Piece of Mind [rI7yrHXQ_S8].mp3" },
-        { title: "Think Twice",                  file: "05-J Dilla - Think Twice [Jb6aZM-7ToQ].mp3" },
-        { title: "59 South",                     file: "01-59 South [71MPJogJXLM].mp3" },
-        { title: "Young and Fine",               file: "19-Young and Fine [IXgkDw0ieJ8].mp3" },
-        { title: "Curly Martin",                 file: "02-Curly Martin [8sBJ1B3dzkA].mp3" },
-        { title: "Do The Astral Plane",          file: "03-Do The Astral Plane [3JafwgU3lDg].mp3" },
-        { title: "The Village",                  file: "17-The Village [64S4RNyoUN0].mp3" },
-      ];
-
-      let current = 0;
+      const STREAM = 'https://distributions-scanners-boom-symphony.trycloudflare.com/live';
       const audio   = document.getElementById('sessionAudio');
-      const art     = document.getElementById('sessionArt');
       const title   = document.getElementById('sessionTitle');
-      const count   = document.getElementById('sessionCount');
       const dot     = document.getElementById('sessionDot');
       const bars    = document.getElementById('sessionBars');
       const btn     = document.getElementById('sessionBtn');
       const iconPlay  = document.getElementById('sessionIconPlay');
       const iconPause = document.getElementById('sessionIconPause');
       const overlay = document.getElementById('sessionOverlay');
-
-      function loadTrack(idx, autoplay) {
-        const t = tracks[idx];
-        audio.src = BASE + encodeURIComponent(t.file);
-        art.src   = '../images/jib-playlist-v1.png';
-        title.textContent  = t.title.toUpperCase();
-        count.textContent  = String(idx + 1).padStart(2, '0') + ' / ' + String(tracks.length).padStart(2, '0');
-        if (autoplay) audio.play().then(() => setPlaying(true)).catch(() => {});
-      }
 
       function setPlaying(on) {
         iconPlay.style.display  = on ? 'none' : '';
@@ -311,26 +265,22 @@
         bars.classList.toggle('active', on);
         overlay.style.display = 'none';
       }
-
-      audio.addEventListener('ended', function () {
-        current = (current + 1) % tracks.length;
-        loadTrack(current, true);
-      });
-
+      function playLive() {
+        // Fresh URL each play so you join at the live edge, not a stale buffer.
+        audio.src = STREAM + '?t=' + Date.now();
+        audio.play().then(() => setPlaying(true)).catch(() => {
+          title.textContent = 'LIVE RADIO OFFLINE — CHECK BACK SOON';
+          overlay.style.display = 'flex';
+        });
+      }
       btn.addEventListener('click', function () {
-        if (audio.paused) { audio.play().then(() => setPlaying(true)).catch(() => {}); }
-        else              { audio.pause(); setPlaying(false); }
+        if (audio.paused) playLive();
+        else { audio.pause(); audio.removeAttribute('src'); audio.load(); setPlaying(false); }
       });
-
-      overlay.addEventListener('click', function () {
-        audio.play().then(() => setPlaying(true)).catch(() => {});
-      });
-
+      overlay.addEventListener('click', playLive);
       audio.addEventListener('playing', () => setPlaying(true));
       audio.addEventListener('pause',   () => setPlaying(false));
-
-      loadTrack(0, false);
-      audio.play().then(() => setPlaying(true)).catch(() => { overlay.style.display = 'flex'; });
+      audio.addEventListener('error',   () => { if (!audio.paused) setPlaying(false); });
     })();
   </script>
 
@@ -361,21 +311,6 @@
     })();
   </script>
 
-  <script>
-    (function () {
-      const track = document.getElementById('spikeTrack');
-      const dots  = document.querySelectorAll('.spike-dot');
-      let idx = 0, total = 3;
-      function go(n) {
-        idx = (n + total) % total;
-        track.style.transform = 'translateX(-' + (idx * 100) + '%)';
-        dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-      }
-      document.querySelector('.spike-prev').addEventListener('click', () => go(idx - 1));
-      document.querySelector('.spike-next').addEventListener('click', () => go(idx + 1));
-      dots.forEach((d, i) => d.addEventListener('click', () => go(i)));
-    })();
-  </script>
 
   <script>
     function playRadioSkip(cb) {
