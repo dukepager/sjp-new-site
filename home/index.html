@@ -28,8 +28,8 @@
     .radio-live{background:#EDF5D8;padding:clamp(2rem,5vw,4rem) clamp(1.5rem,6vw,5rem)}
     .radio-card{max-width:860px;margin:0 auto;background:#111;border-radius:20px;padding:clamp(1.8rem,5vw,2.6rem);color:#f2f2f0;box-shadow:0 18px 40px rgba(60,80,20,.18)}
     .radio-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
-    .onair-pill{display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid #A6E22E;color:#A6E22E;border-radius:999px;padding:.4rem .9rem;font-size:.7rem;letter-spacing:.22em;font-weight:700}
-    .onair-pill i{width:9px;height:9px;border-radius:50%;background:#A6E22E;animation:sjpPulse 1.2s infinite}
+    .onair-pill{display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid #E61E1E;color:#E61E1E;border-radius:999px;padding:.4rem .9rem;font-size:.7rem;letter-spacing:.22em;font-weight:700}
+    .onair-pill i{width:9px;height:9px;border-radius:50%;background:#E61E1E;animation:sjpPulse 1.2s infinite}
     @keyframes sjpPulse{0%,100%{opacity:1}50%{opacity:.25}}
     .radio-from{font-size:.7rem;letter-spacing:.22em;opacity:.65}
     .radio-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,9vw,5.2rem);line-height:.95;letter-spacing:.04em;margin:1.4rem 0 .4rem}
@@ -111,11 +111,11 @@
       <audio id="sessionAudio" preload="none"></audio>
       <div class="radio-top">
         <span class="onair-pill"><i></i>ON AIR</span>
-        <span class="radio-from">LIVE FROM ATLANTA</span>
+        <span class="radio-from">WE ARE LIVE</span>
       </div>
       <h2 class="radio-title">SOME JAZZ<br>PLAYING <em>RADIO</em></h2>
       <p class="radio-hosts">Duke + MoRuf, live together. Same music, same time.</p>
-      <p class="radio-sched">Launch Sun Dec 27 · 6PM EST — then every Sunday 6PM EST</p>
+      <p class="radio-sched">Soft launch — live now · Full launch Sun Dec 27 · 6PM EST, then every Sunday</p>
       <div class="radio-controls">
         <button class="radio-play" id="sessionBtn" aria-label="Play live radio">
           <svg id="sessionIconPlay" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M8 5v14l11-7z"/></svg>
@@ -294,7 +294,7 @@
         if (audio.paused) playLive();
         else { audio.pause(); audio.removeAttribute('src'); audio.load(); setPlaying(false); }
       });
-      audio.addEventListener('playing', () => setPlaying(true));
+      audio.addEventListener('playing', () => { title.textContent = 'You are listening live'; setPlaying(true); });
       audio.addEventListener('pause',   () => setPlaying(false));
       audio.addEventListener('error',   () => { if (!audio.paused) setPlaying(false); });
     })();
